@@ -1,0 +1,37 @@
+# Configuración para hosting Apache (se copia tal cual a /out).
+# Si el hosting no es Apache (Netlify, Vercel, Nginx, etc.) este archivo se ignora.
+
+Options -Indexes
+DirectoryIndex index.html
+DirectorySlash On
+
+# Página 404 propia del sitio
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Descomentar cuando el hosting tenga certificado SSL activo:
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Unificar dominio en www.gasei.com.ar
+  RewriteCond %{HTTP_HOST} ^gasei\.com\.ar$ [NC]
+  RewriteRule ^ http://www.gasei.com.ar%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/x-icon "access plus 30 days"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml text/plain application/xml
+</IfModule>

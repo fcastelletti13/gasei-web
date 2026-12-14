@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "caselogic",
+    "name": "Caselogic",
+    "categories": [
+      {
+        "slug": "fundas-porta-notebook",
+        "name": "Fundas"
+      },
+      {
+        "slug": "maletines-porta-notebook",
+        "name": "Maletines"
+      },
+      {
+        "slug": "mochilas-porta-notebook",
+        "name": "Mochilas"
+      },
+      {
+        "slug": "porta-accesorios",
+        "name": "Porta Accesorios"
+      }
+    ]
+  },
+  {
+    "slug": "ezviz",
+    "name": "EZVIZ",
+    "categories": [
+      {
+        "slug": "camaras",
+        "name": "Cámaras"
+      }
+    ]
+  },
+  {
+    "slug": "honor",
+    "name": "Honor",
+    "categories": [
+      {
+        "slug": "auriculares",
+        "name": "Auriculares"
+      },
+      {
+        "slug": "boombox",
+        "name": "Boombox"
+      },
+      {
+        "slug": "smart-band",
+        "name": "Smart Band"
+      },
+      {
+        "slug": "smart-watch",
+        "name": "Smart Watch"
+      }
+    ]
+  },
+  {
+    "slug": "motorola",
+    "name": "Motorola",
+    "categories": [
+      {
+        "slug": "auriculares",
+        "name": "Auriculares"
+      }
+    ]
+  },
+  {
+    "slug": "pure-gear",
+    "name": "Pure Gear",
+    "categories": [
+      {
+        "slug": "fundas-porta-notebook",
+        "name": "Fundas"
+      },
+      {
+        "slug": "vidrio-templado",
+        "name": "Vidrio templado"
+      }
+    ]
+  },
+  {
+    "slug": "sandisk",
+    "name": "SanDisk",
+    "categories": [
+      {
+        "slug": "memoria-flash",
+        "name": "Memoria Flash"
+      },
+      {
+        "slug": "pen-drive",
+        "name": "Pen Drive"
+      }
+    ]
+  },
+  {
+    "slug": "thule",
+    "name": "Thule",
+    "categories": [
+      {
+        "slug": "bolsos",
+        "name": "Bolsos"
+      },
+      {
+        "slug": "fundas-porta-notebook",
+        "name": "Fundas"
+      },
+      {
+        "slug": "maletas-de-viaje",
+        "name": "Maletas de viaje"
+      }
+    ]
+  },
+  {
+    "slug": "verbatim",
+    "name": "Verbatim",
+    "categories": [
+      {
+        "slug": "memoria-flash",
+        "name": "Memoria Flash"
+      },
+      {
+        "slug": "pen-drive",
+        "name": "Pen Drive"
+      }
+    ]
+  }
+]

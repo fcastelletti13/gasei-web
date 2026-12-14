@@ -1,0 +1,30 @@
+{
+  "quienesSomos": {
+    "title": "Quienes somos",
+    "lead": [
+      "Somos una empresa con más de 35 años en el mercado argentino distribuyendo productos electrónicos de la más alta calidad.",
+      "Nuestra misión consiste en satisfacer las expectativas de los consumidores, generando valor a nuestros clientes, proveedores, colaboradores y socios."
+    ],
+    "body": [
+      "Gasei S.A. es una empresa argentina con más de <strong>35 años</strong> de trayectoria en el mercado argentino, distribuye, fabrica y comercializa <strong>productos tecnológicos y accesorios</strong>.",
+      "Su <strong>equipo técnico especializado</strong> garantizan la calidad de sus productos y el servicio post venta en todo el país."
+    ],
+    "valuesTitle": "Nuestros valores",
+    "values": ["Integridad", "Compromiso", "Orientación del cliente", "Trabajo en equipo", "Responsabilidad social"],
+    "visionTitle": "Nuestra visión:",
+    "vision": [
+      { "icon": "lider", "text": "Ser líderes en los mercados en los que participamos." },
+      { "icon": "comercializacion", "text": "Ser reconocidos por nuestros clientes y proveedores como la empresa que brinda el mejor servicio de comercialización." },
+      { "icon": "equipo", "text": "Contar con un equipo de trabajo altamente comprometido y motivado para alcanzar los objetivos corporativos." }
+    ]
+  },
+  "asistenciaTecnica": {
+    "title": "Asistencia Técnica",
+    "text": "Envíenos su consulta por correo electronico a:"
+  },
+  "contacto": {
+    "title": "Contacto",
+    "lead": "Completá el formulario y te responderemos a la brevedad. También podés comunicarte por teléfono o email.",
+    "subjects": ["Consulta comercial", "Asistencia técnica", "Recursos humanos", "Otro"]
+  }
+}

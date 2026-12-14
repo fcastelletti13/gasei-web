@@ -1,0 +1,142 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Azul institucional Gasei (#005292) y escala derivada */
+  --color-brand-50: #eef5fb;
+  --color-brand-100: #d6e6f4;
+  --color-brand-200: #aecde9;
+  --color-brand-300: #7aaed9;
+  --color-brand-400: #3f87c2;
+  --color-brand-500: #1469a8;
+  --color-brand-600: #005292;
+  --color-brand-700: #00447a;
+  --color-brand-800: #003763;
+  --color-brand-900: #002a4c;
+  --color-brand-950: #001a30;
+
+  /* Dorado del sitio original (#aca039), usado como acento */
+  --color-accent-100: #f4f1d9;
+  --color-accent-400: #c4b84d;
+  --color-accent-500: #aca039;
+  --color-accent-600: #8f8530;
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-white text-slate-700 antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply text-slate-900;
+    text-wrap: balance;
+  }
+  ::selection {
+    @apply bg-brand-100 text-brand-900;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-500;
+  }
+}
+
+@utility container-page {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-60;
+}
+@utility btn-primary {
+  @apply btn bg-brand-600 text-white hover:bg-brand-700;
+}
+@utility btn-outline {
+  @apply btn border border-slate-300 bg-white text-slate-800 hover:border-brand-600 hover:text-brand-700;
+}
+@utility btn-light {
+  @apply btn bg-white text-brand-700 hover:bg-brand-50;
+}
+@utility field {
+  @apply block w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-slate-900 transition placeholder:text-slate-400 focus:border-brand-500 focus:ring-4 focus:ring-brand-100 focus:outline-none;
+}
+
+@layer components {
+  /* Contenido enriquecido proveniente de los JSON (pestañas de productos y notas) */
+  .rich {
+    @apply leading-relaxed text-slate-700;
+  }
+  .rich > * + * {
+    @apply mt-4;
+  }
+  .rich h2 {
+    @apply mt-8 text-xl font-bold;
+  }
+  .rich h3 {
+    @apply mt-6 text-lg font-semibold;
+  }
+  .rich h3:first-child,
+  .rich h2:first-child {
+    @apply mt-0;
+  }
+  .rich ul {
+    @apply space-y-2 pl-0;
+  }
+  .rich ul > li {
+    @apply relative pl-6;
+  }
+  .rich ul > li::before {
+    content: '';
+    @apply absolute top-[0.6em] left-1 size-2 rounded-full bg-brand-500;
+  }
+  .rich ol {
+    @apply list-decimal space-y-2 pl-6;
+  }
+  .rich a {
+    @apply font-medium break-words text-brand-600 underline decoration-brand-200 underline-offset-4 hover:decoration-brand-600;
+  }
+  .rich img {
+    @apply h-auto max-w-full rounded-xl;
+  }
+  .rich strong {
+    @apply font-semibold text-slate-900;
+  }
+  .rich table {
+    @apply w-full overflow-hidden rounded-xl border border-slate-200 text-sm;
+  }
+  .rich td,
+  .rich th {
+    @apply border-b border-slate-200 px-4 py-2 align-top;
+  }
+  .rich tr:nth-child(even) td {
+    @apply bg-slate-50;
+  }
+  .rich .nota-grid {
+    @apply grid grid-cols-2 gap-4 sm:grid-cols-4;
+  }
+  .rich .nota-grid a {
+    @apply flex flex-col items-center gap-2 rounded-xl border border-slate-200 p-3 text-center no-underline transition hover:border-brand-300 hover:shadow-md;
+  }
+  .rich .nota-grid img {
+    @apply aspect-square w-full object-contain;
+  }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+}
