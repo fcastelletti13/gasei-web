@@ -28,7 +28,6 @@ const unique = (items, label) => {
 
 const brands = read('brands.json')
 const products = read('products.json')
-const notas = read('notas.json')
 const banners = read('banners.json')
 const site = read('site.json')
 read('pages.json')
@@ -61,14 +60,6 @@ for (const b of brands) {
   }
 }
 
-unique(notas, 'Nota')
-for (const n of notas) {
-  const where = `Nota "${n.slug}"`
-  for (const f of ['title', 'summary', 'body']) if (!n[f]) err(`${where}: falta "${f}"`)
-  if (n.image) checkImage(n.image, where)
-  for (const [, src] of (n.body ?? '').matchAll(/src="(\/[^"]+)"/g)) checkImage(src, where)
-}
-
 banners.forEach((b, i) => {
   const where = `Banner ${i + 1}`
   checkImage(b.image, where)
@@ -83,4 +74,4 @@ if (errors.length) {
   console.error(`\n${errors.length} problema(s) en /data:\n- ${errors.join('\n- ')}\n`)
   process.exit(1)
 }
-console.log(`Datos OK ✔  ${brands.length} marcas, ${products.length} productos, ${notas.length} notas, ${banners.length} banners`)
+console.log(`Datos OK ✔  ${brands.length} marcas, ${products.length} productos, ${banners.length} banners`)

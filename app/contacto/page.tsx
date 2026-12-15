@@ -3,6 +3,8 @@ import { Suspense } from 'react'
 import { Briefcase, Mail, MapPin, Phone } from 'lucide-react'
 import ContactForm, { ContactFormFromUrl } from '@/components/ContactForm'
 import PageHero from '@/components/PageHero'
+import SalesPoints from '@/components/SalesPoints'
+import { WhatsAppIcon } from '@/components/SocialIcons'
 import { pages, site } from '@/lib/data'
 
 const content = pages.contacto
@@ -55,6 +57,20 @@ export default function ContactoPage() {
               </div>
             </li>
             <li className="flex gap-4">
+              <WhatsAppIcon className="mt-0.5 size-6 shrink-0 text-brand-600" aria-hidden />
+              <div>
+                <p className="font-bold text-slate-900">WhatsApp</p>
+                <a
+                  href={site.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-slate-600 hover:text-brand-700"
+                >
+                  {site.whatsapp}
+                </a>
+              </div>
+            </li>
+            <li className="flex gap-4">
               <Mail className="mt-0.5 size-6 shrink-0 text-brand-600" aria-hidden />
               <div>
                 <p className="font-bold text-slate-900">E-mail</p>
@@ -76,6 +92,10 @@ export default function ContactoPage() {
               </div>
             </li>
           </ul>
+          <div className="rounded-3xl bg-slate-50 p-8">
+            <h2 className="mb-5 font-bold text-slate-900">Puntos de venta</h2>
+            <SalesPoints variant="light" />
+          </div>
           <div className="overflow-hidden rounded-3xl border border-slate-200">
             <iframe
               title={`Mapa: ${site.address.street}, ${site.address.city}`}

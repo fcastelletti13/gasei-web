@@ -16,7 +16,6 @@ const links = [
   { href: '/quienes-somos/', label: 'Quienes Somos' },
   { href: '/asistencia-tecnica/', label: 'Asistencia Técnica' },
   { href: '/productos/', label: 'Productos', mega: true },
-  { href: '/notas/', label: 'Blog', match: ['/notas/', '/blog/'] },
   { href: '/contacto/', label: 'Contacto' },
 ]
 
@@ -62,7 +61,7 @@ export default function MainNav({ brands }: { brands: NavBrand[] }) {
   }, [mobileOpen])
 
   const isActive = (l: (typeof links)[number]) =>
-    (l.match ?? [l.href]).some((m) => pathname === m || pathname.startsWith(m))
+    pathname === l.href || pathname.startsWith(l.href)
 
   const openMega = () => {
     if (closeTimer.current) clearTimeout(closeTimer.current)

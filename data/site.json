@@ -2,7 +2,7 @@
   "name": "Gasei S.A.",
   "shortName": "Gasei",
   "url": "https://www.gasei.com.ar",
-  "title": "Gasei - Distribuidor Oficial de Motorola, Case Logic, Sandisk, Thule, Pure-Gear",
+  "title": "Gasei - Distribuidor Oficial de Motorola, Honor, Case Logic, Thule, EZVIZ, Pure Gear, Lexar, Toshiba y Unnic",
   "description": "Comercializa Accesorios de Audio y Celulares, Mochilas, Maletines, Morrales, Porta Cámaras, Valijas, Maletas, Bolsos",
   "address": {
     "street": "Av. Iriarte 2568",
@@ -10,11 +10,33 @@
     "postalCode": "CP1291",
     "country": "Argentina"
   },
-  "phone": "(+54-11) 4303-0480",
+  "phone": "(+54) 911 4303-0480",
   "phoneHref": "+541143030480",
   "email": "info@gasei.com.ar",
   "hrEmail": "rrhh@gasei.com.ar",
-  "about": "Somos una empresa con más de 35 años en el mercado argentino distribuyendo productos electrónicos de la más alta calidad.",
+  "whatsapp": "+54 9 11 3858-5536",
+  "whatsappHref": "https://wa.me/5491138585536",
+  "salesPoints": [
+    {
+      "name": "Tienda Nómada",
+      "detail": "Tienda online",
+      "href": "https://tiendanomada.com.ar/",
+      "icon": "store"
+    },
+    {
+      "name": "Tienda oficial Thule",
+      "detail": "Mercado Libre",
+      "href": "https://www.mercadolibre.com.ar/tienda/thule",
+      "icon": "cart"
+    },
+    {
+      "name": "@nomada.go",
+      "detail": "Instagram",
+      "href": "https://www.instagram.com/nomada.go/",
+      "icon": "instagram"
+    }
+  ],
+  "about": "Somos una empresa con más de 45 años en el mercado argentino distribuyendo productos electrónicos de la más alta calidad.",
   "cv": {
     "title": "¿Te interesa unirte a nuestro equipo?",
     "text": "Dejános tu cv via email:"

@@ -1,9 +1,10 @@
 import Link from 'next/link'
-import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react'
-import { getBrands, getNotas, site, urls } from '@/lib/data'
+import { Mail, MapPin, Phone } from 'lucide-react'
+import { getBrands, site, urls } from '@/lib/data'
+import SalesPoints from './SalesPoints'
+import { WhatsAppIcon } from './SocialIcons'
 
 export default function Footer() {
-  const notas = getNotas().slice(0, 3)
   const year = new Date().getFullYear()
 
   return (
@@ -28,6 +29,12 @@ export default function Footer() {
               <Phone className="mt-0.5 size-4 shrink-0 text-accent-400" aria-hidden />
               <a href={`tel:${site.phoneHref}`} className="hover:text-white">
                 Tel: {site.phone}
+              </a>
+            </p>
+            <p className="flex gap-3">
+              <WhatsAppIcon className="mt-0.5 size-4 shrink-0 text-accent-400" aria-hidden />
+              <a href={site.whatsappHref} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                WhatsApp: {site.whatsapp}
               </a>
             </p>
             <p className="flex gap-3">
@@ -67,29 +74,17 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Blog */}
+        {/* Puntos de venta */}
         <div>
-          <h2 className="text-sm font-bold tracking-widest text-white uppercase">Nuestro Blog</h2>
-          <ul className="mt-4 space-y-3 text-sm">
-            {notas.map((n) => (
-              <li key={n.slug}>
-                <Link href={urls.nota(n.slug)} className="line-clamp-2 hover:text-white">
-                  {n.title}
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <Link
-            href={urls.notas()}
-            className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-accent-400 hover:text-white"
-          >
-            Entrar al Blog de Gasei <ArrowRight className="size-4" aria-hidden />
-          </Link>
+          <h2 className="text-sm font-bold tracking-widest text-white uppercase">Puntos de venta</h2>
+          <div className="mt-4">
+            <SalesPoints />
+          </div>
         </div>
       </div>
 
       <div className="border-t border-white/10">
-        <div className="container-page flex flex-col gap-2 py-6 text-xs text-brand-200/70 sm:flex-row sm:items-center sm:justify-between">
+        <div className="container-page flex flex-col gap-2 py-6 pb-24 text-xs sm:pr-24 sm:pb-6 text-brand-200/70 sm:flex-row sm:items-center sm:justify-between">
           <p>
             Copyright © {year} {site.name} Todos los derechos reservados.
           </p>

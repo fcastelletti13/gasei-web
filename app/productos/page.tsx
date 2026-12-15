@@ -8,7 +8,7 @@ import { toSearchItem } from '@/lib/cards'
 
 export const metadata: Metadata = {
   title: 'Productos',
-  description: 'Catálogo de productos Gasei: Case Logic, EZVIZ, Honor, Motorola, Pure Gear, SanDisk, Thule y Verbatim.',
+  description: 'Catálogo de productos Gasei: Case Logic, EZVIZ, Honor, Lexar, Motorola, Pure Gear, Thule, Toshiba y Unnic.',
   alternates: { canonical: urls.products() },
 }
 

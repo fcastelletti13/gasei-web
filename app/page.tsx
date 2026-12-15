@@ -1,11 +1,9 @@
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import HeroCarousel from '@/components/HeroCarousel'
-import NotaCard from '@/components/NotaCard'
-import { countProducts, getBanners, getBrands, getNotas, pages, site, urls } from '@/lib/data'
+import { countProducts, getBanners, getBrands, pages, site, urls } from '@/lib/data'
 
 export default function HomePage() {
-  const notas = getNotas().slice(0, 3)
   const brands = getBrands()
 
   return (
@@ -43,28 +41,6 @@ export default function HomePage() {
                   <ArrowRight className="size-4 transition group-hover:translate-x-0.5" aria-hidden />
                 </span>
               </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      {/* Novedades */}
-      <section className="container-page mt-20 sm:mt-24" aria-labelledby="novedades">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <p className="text-sm font-bold tracking-widest text-accent-600 uppercase">Blog</p>
-            <h2 id="novedades" className="mt-2 text-3xl font-extrabold tracking-tight">
-              Novedades
-            </h2>
-          </div>
-          <Link href={urls.notas()} className="inline-flex items-center gap-1 font-semibold text-brand-600 hover:text-brand-800">
-            Ver todas las novedades <ArrowRight className="size-4" aria-hidden />
-          </Link>
-        </div>
-        <ul className="mt-8 grid gap-6 md:grid-cols-3">
-          {notas.map((n) => (
-            <li key={n.slug}>
-              <NotaCard nota={n} />
             </li>
           ))}
         </ul>

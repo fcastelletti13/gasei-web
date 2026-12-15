@@ -40,16 +40,26 @@
         "name": "Auriculares"
       },
       {
-        "slug": "boombox",
-        "name": "Boombox"
-      },
-      {
-        "slug": "smart-band",
-        "name": "Smart Band"
-      },
-      {
         "slug": "smart-watch",
         "name": "Smart Watch"
+      },
+      {
+        "slug": "power-bank",
+        "name": "Power Bank"
+      }
+    ]
+  },
+  {
+    "slug": "lexar",
+    "name": "Lexar",
+    "categories": [
+      {
+        "slug": "memoria-flash",
+        "name": "Memoria Flash"
+      },
+      {
+        "slug": "pen-drive",
+        "name": "Pen Drive"
       }
     ]
   },
@@ -60,6 +70,14 @@
       {
         "slug": "auriculares",
         "name": "Auriculares"
+      },
+      {
+        "slug": "parlantes",
+        "name": "Parlantes"
+      },
+      {
+        "slug": "smart-watch",
+        "name": "Smart Watch"
       }
     ]
   },
@@ -68,26 +86,16 @@
     "name": "Pure Gear",
     "categories": [
       {
-        "slug": "fundas-porta-notebook",
-        "name": "Fundas"
-      },
-      {
         "slug": "vidrio-templado",
         "name": "Vidrio templado"
-      }
-    ]
-  },
-  {
-    "slug": "sandisk",
-    "name": "SanDisk",
-    "categories": [
-      {
-        "slug": "memoria-flash",
-        "name": "Memoria Flash"
       },
       {
-        "slug": "pen-drive",
-        "name": "Pen Drive"
+        "slug": "cargadores",
+        "name": "Cargadores"
+      },
+      {
+        "slug": "fundas-para-celular",
+        "name": "Fundas para celular"
       }
     ]
   },
@@ -100,26 +108,56 @@
         "name": "Bolsos"
       },
       {
-        "slug": "fundas-porta-notebook",
-        "name": "Fundas"
-      },
-      {
         "slug": "maletas-de-viaje",
         "name": "Maletas de viaje"
+      },
+      {
+        "slug": "mochilas",
+        "name": "Mochilas"
       }
     ]
   },
   {
-    "slug": "verbatim",
-    "name": "Verbatim",
+    "slug": "toshiba",
+    "name": "Toshiba",
     "categories": [
       {
-        "slug": "memoria-flash",
-        "name": "Memoria Flash"
+        "slug": "pilas-recargables",
+        "name": "Pilas Recargables"
       },
       {
-        "slug": "pen-drive",
-        "name": "Pen Drive"
+        "slug": "cargadores",
+        "name": "Cargadores"
+      },
+      {
+        "slug": "linternas",
+        "name": "Linternas"
+      }
+    ]
+  },
+  {
+    "slug": "unnic",
+    "name": "Unnic",
+    "categories": [
+      {
+        "slug": "freidoras-de-aire",
+        "name": "Freidoras de Aire"
+      },
+      {
+        "slug": "cafeteras",
+        "name": "Cafeteras"
+      },
+      {
+        "slug": "pavas-electricas",
+        "name": "Pavas Eléctricas"
+      },
+      {
+        "slug": "aspiradoras",
+        "name": "Aspiradoras"
+      },
+      {
+        "slug": "deportes",
+        "name": "Deportes"
       }
     ]
   }

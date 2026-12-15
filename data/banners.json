@@ -1,42 +1,42 @@
 [
   {
-    "image": "/img/banners/honor-x5-slider-1140x555-1.jpg",
-    "alt": "Honor_X5",
-    "href": "/productos/auricular-honor-x5/"
+    "image": "/img/banners/ezviz-h3c-2k-banner.jpg",
+    "alt": "EZVIZ Cámara H3c 2K: Seguridad exterior con imagen 2K y visión nocturna",
+    "href": "/productos/camara-ezviz-h3c-2k-exterior/"
   },
   {
-    "image": "/img/banners/moto-buds085-slider-1.jpg",
-    "alt": "Moto-Buds085",
-    "href": "/productos/auricular-motorola-moto-buds-085/"
+    "image": "/img/banners/ezviz-h8c-2k-banner.jpg",
+    "alt": "EZVIZ Cámara H8c 2K con movimiento: Giro de 350°, seguimiento automático y detección con IA",
+    "href": "/productos/camara-ezviz-h8c-2k-exterior/"
   },
   {
-    "image": "/img/banners/banner-gasei-01.jpg",
-    "alt": "Verbatim - Tu mejor opcion en tecnologia",
-    "href": "/productos/verbatim/"
+    "image": "/img/banners/unnic-cofipro-banner.jpg",
+    "alt": "Unnic Cafetera COFiPRO: Superautomática con molinillo, 20 bares y depósito de leche",
+    "href": "/productos/unnic-cafetera-cof07-cofipro/"
   },
   {
-    "image": "/img/banners/ezviz-slider-ga-c6n-2.jpg",
-    "alt": "EZVIZ",
-    "href": "/productos/ezviz/"
+    "image": "/img/banners/honor-headphones-pro-banner.jpg",
+    "alt": "Honor Choice Headphones Pro: Cancelación activa de ruido y hasta 70 h de batería",
+    "href": "/productos/honor-choice-headphones-pro/"
   },
   {
-    "image": "/img/banners/caselogic-2022-propel-slider-01.jpg",
-    "alt": "Case_Life_Simplified",
+    "image": "/img/banners/thule-subterra-2-banner.jpg",
+    "alt": "Thule Subterra 2: Equipaje pensado para viajar más liviano",
+    "href": "/productos/thule-subterra-2-tsr490/"
+  },
+  {
+    "image": "/img/banners/honor-cubuds-banner.jpg",
+    "alt": "Honor Choice Cubuds: Estuche con pantalla táctil y hasta 50 h de batería",
+    "href": "/productos/honor-choice-cubuds/"
+  },
+  {
+    "image": "/img/banners/motorola-rokr-600-banner.jpg",
+    "alt": "Motorola Parlante ROKR 600: 30 W de potencia y resistencia IP67",
+    "href": "/productos/motorola-rokr-600/"
+  },
+  {
+    "image": "/img/banners/caselogic-invigo-banner.jpg",
+    "alt": "Case Logic Línea Invigo: Mochilas, fundas y porta accesorios para tu día a día",
     "href": "/productos/caselogic/"
-  },
-  {
-    "image": "/img/banners/z410-usb-ultra-shift-banner-1.jpg",
-    "alt": "SanDisk Z410",
-    "href": "/productos/usb-sandisk-ultra-shift/"
-  },
-  {
-    "image": "/img/banners/thule-subterra.jpg",
-    "alt": "Thule Subterra",
-    "href": "/productos/thule-maleta-con-ruedas-subterra-tsrs322/"
-  },
-  {
-    "image": "/img/banners/web-gaseibannerad-05-19.jpg",
-    "alt": "Pure Gear HD",
-    "href": "/productos/pure-gear/vidrio-templado/"
   }
 ]

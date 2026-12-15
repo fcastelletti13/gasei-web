@@ -8,7 +8,6 @@
  */
 import brandsJson from '@/data/brands.json'
 import productsJson from '@/data/products.json'
-import notasJson from '@/data/notas.json'
 import bannersJson from '@/data/banners.json'
 import siteJson from '@/data/site.json'
 import pagesJson from '@/data/pages.json'
@@ -37,15 +36,6 @@ export type Product = {
   related: string[]
 }
 
-export type Nota = {
-  slug: string
-  title: string
-  summary: string
-  image: string
-  /** HTML del cuerpo de la nota */
-  body: string
-}
-
 export type Banner = { image: string; alt: string; href: string }
 
 export const site = siteJson
@@ -60,7 +50,6 @@ const collator = new Intl.Collator('es', { sensitivity: 'base', numeric: true })
 
 const brands: Brand[] = brandsJson
 const products: Product[] = [...(productsJson as Product[])].sort((a, b) => collator.compare(a.name, b.name))
-const notas: Nota[] = notasJson
 const banners: Banner[] = bannersJson
 
 export function getBrands(): Brand[] {
@@ -101,15 +90,6 @@ export function countProducts(brand: string, category?: string): number {
   return getProducts({ brand, category }).length
 }
 
-/** Notas ordenadas de la más nueva a la más vieja */
-export function getNotas(): Nota[] {
-  return notas
-}
-
-export function getNota(slug: string): Nota | undefined {
-  return notas.find((n) => n.slug === slug)
-}
-
 export function getBanners(): Banner[] {
   return banners
 }
@@ -121,8 +101,6 @@ export const urls = {
   brand: (brand: string) => `/productos/${brand}/`,
   category: (brand: string, category: string) => `/productos/${brand}/${category}/`,
   product: (slug: string) => `/productos/${slug}/`,
-  notas: () => '/notas/',
-  nota: (slug: string) => `/notas/${slug}/`,
   /** Paginación con el mismo formato del sitio original: /productos/page2/ */
   page: (base: string, page: number) => (page <= 1 ? base : `${base}page${page}/`),
 }
