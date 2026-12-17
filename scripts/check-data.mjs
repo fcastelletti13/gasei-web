@@ -35,6 +35,7 @@ read('pages.json')
 const brandSlugs = unique(brands, 'Marca')
 for (const b of brands) {
   if (!b.name) err(`Marca "${b.slug}": falta "name"`)
+  if (b.logo) checkImage(b.logo, `Marca "${b.slug}"`)
   unique(b.categories ?? [], `Categoría de ${b.slug}`)
 }
 

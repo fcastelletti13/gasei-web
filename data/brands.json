@@ -2,6 +2,7 @@
   {
     "slug": "caselogic",
     "name": "Caselogic",
+    "logo": "/img/marcas/caselogic.png",
     "categories": [
       {
         "slug": "fundas-porta-notebook",
@@ -24,6 +25,7 @@
   {
     "slug": "ezviz",
     "name": "EZVIZ",
+    "logo": "/img/marcas/ezviz.png",
     "categories": [
       {
         "slug": "camaras",
@@ -34,6 +36,7 @@
   {
     "slug": "honor",
     "name": "Honor",
+    "logo": "/img/marcas/honor.svg",
     "categories": [
       {
         "slug": "auriculares",
@@ -52,6 +55,7 @@
   {
     "slug": "lexar",
     "name": "Lexar",
+    "logo": "/img/marcas/lexar.png",
     "categories": [
       {
         "slug": "memoria-flash",
@@ -66,6 +70,7 @@
   {
     "slug": "motorola",
     "name": "Motorola",
+    "logo": "/img/marcas/motorola.png",
     "categories": [
       {
         "slug": "auriculares",
@@ -84,6 +89,7 @@
   {
     "slug": "pure-gear",
     "name": "Pure Gear",
+    "logo": "/img/marcas/pure-gear.png",
     "categories": [
       {
         "slug": "vidrio-templado",
@@ -102,6 +108,7 @@
   {
     "slug": "thule",
     "name": "Thule",
+    "logo": "/img/marcas/thule.png",
     "categories": [
       {
         "slug": "bolsos",
@@ -120,6 +127,7 @@
   {
     "slug": "toshiba",
     "name": "Toshiba",
+    "logo": "/img/marcas/toshiba.png",
     "categories": [
       {
         "slug": "pilas-recargables",
@@ -138,6 +146,7 @@
   {
     "slug": "unnic",
     "name": "Unnic",
+    "logo": "/img/marcas/unnic.png",
     "categories": [
       {
         "slug": "freidoras-de-aire",

@@ -13,7 +13,7 @@ import siteJson from '@/data/site.json'
 import pagesJson from '@/data/pages.json'
 
 export type Category = { slug: string; name: string }
-export type Brand = { slug: string; name: string; categories: Category[] }
+export type Brand = { slug: string; name: string; /** Ruta del logo en public/ */ logo?: string; categories: Category[] }
 
 export type Product = {
   slug: string

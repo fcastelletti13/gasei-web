@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import HeroCarousel from '@/components/HeroCarousel'
+import SalesPointsStrip from '@/components/SalesPointsStrip'
 import { countProducts, getBanners, getBrands, pages, site, urls } from '@/lib/data'
 
 export default function HomePage() {
@@ -9,7 +10,10 @@ export default function HomePage() {
   return (
     <>
       <div className="container-page pt-6 sm:pt-8">
-        <HeroCarousel banners={getBanners()} />
+        <SalesPointsStrip />
+        <div className="mt-6">
+          <HeroCarousel banners={getBanners()} />
+        </div>
       </div>
 
       {/* Marcas */}
@@ -32,9 +36,16 @@ export default function HomePage() {
                 href={urls.brand(b.slug)}
                 className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-5 transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lg hover:shadow-brand-900/5 sm:p-6"
               >
-                <span className="text-xl font-extrabold tracking-tight text-slate-900 group-hover:text-brand-700 sm:text-2xl">
-                  {b.name}
-                </span>
+                {b.logo ? (
+                  <span className="flex h-10 items-center sm:h-12">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={b.logo} alt={b.name} className="h-full w-auto max-w-[80%] object-contain object-left" loading="lazy" />
+                  </span>
+                ) : (
+                  <span className="text-xl font-extrabold tracking-tight text-slate-900 group-hover:text-brand-700 sm:text-2xl">
+                    {b.name}
+                  </span>
+                )}
                 <span className="mt-2 line-clamp-2 text-sm text-slate-500">{b.categories.map((c) => c.name).join(' · ')}</span>
                 <span className="mt-auto flex items-center justify-between pt-5 text-sm font-semibold text-brand-600">
                   {countProducts(b.slug)} productos
